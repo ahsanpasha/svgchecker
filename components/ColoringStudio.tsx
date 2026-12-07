@@ -480,6 +480,7 @@ export default function ColoringStudio() {
     }
   };
 
+
   const handleOpenCertificate = () => {
     const url = getCompositedDataUrl();
     setCertPreviewUrl(url);
